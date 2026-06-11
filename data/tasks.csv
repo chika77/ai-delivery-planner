@@ -1,0 +1,16 @@
+task_id,task_name,complexity,required_skill,dependency,status
+T001,Project Kickoff & Requirements Gathering,Low,Product Management,,In Progress
+T002,System Architecture Design,High,Backend,T001,Not Started
+T003,Database Schema Design,Medium,Backend,T001,Not Started
+T004,UI/UX Wireframes,Medium,Design,T001,Not Started
+T005,Backend API Development,High,Backend,"T002,T003",Not Started
+T006,Frontend Development,High,Frontend,"T004,T005",Not Started
+T007,Payment Integration,High,Backend,T005,Not Started
+T008,Unit Testing - Backend,Medium,QA,T005,Not Started
+T009,Unit Testing - Frontend,Medium,QA,T006,Not Started
+T010,Integration Testing,High,QA,"T008,T009",Not Started
+T011,Performance Testing,Medium,QA,T010,Not Started
+T012,Security Audit,Medium,Backend,"T007,T010",Not Started
+T013,UAT with Stakeholders,Medium,Product Management,T011,Not Started
+T014,Deployment to Staging,Low,DevOps,T013,Not Started
+T015,Production Deployment & Go-Live,Low,DevOps,T014,Not Started

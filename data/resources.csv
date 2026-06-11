@@ -1,0 +1,9 @@
+member_id,name,skill,capacity_pct,role,timezone
+M001,Ahmed Al-Rashid,Backend,90,Senior Engineer,GST
+M002,Sara Mohammed,Frontend,85,Mid Engineer,GST
+M003,Khalid Hassan,Backend,70,Mid Engineer,EET
+M004,Priya Sharma,Design,100,Senior Designer,IST
+M005,Omar Youssef,QA,80,QA Engineer,GST
+M006,Fatima Al-Zahra,Product Management,100,Senior PM,GST
+M007,Daniel Okonkwo,DevOps,75,DevOps Engineer,WAT
+M008,Aisha Noor,Frontend,90,Senior Engineer,PKT
